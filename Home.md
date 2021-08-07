@@ -20,3 +20,15 @@ Run "/af flag <country>" with a two letter code or the country name to select th
 All flag permissions are "af.<country two letter ISO code>". Two letter country codes are at 
 
 [ISO 3166-1 alpha-2 - Wikipedia](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2)
+
+#Custom Flags:
+
+1. Upload the image you want into the plugins data folder. The image should be small to be easier on the server.
+
+2. Rename the image file to a two letter code that has not been taken by a country here 
+
+[ISO 3166-1 alpha-2 - Wikipedia](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2)
+
+3. Make sure the image is a png and run the server.
+
+4. Report any errors on the issues tab on this Github repo.
