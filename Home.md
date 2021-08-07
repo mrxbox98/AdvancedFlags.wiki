@@ -21,7 +21,7 @@ All flag permissions are "af.<country two letter ISO code>". Two letter country 
 
 [ISO 3166-1 alpha-2 - Wikipedia](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2)
 
-#Custom Flags:
+# Custom Flags:
 
 1. Upload the image you want into the plugins data folder. The image should be small to be easier on the server.
 
