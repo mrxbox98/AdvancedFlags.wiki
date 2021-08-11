@@ -32,3 +32,9 @@ All flag permissions are "af.<country two letter ISO code>". Two letter country 
 3. Make sure the image is a png and run the server.
 
 4. Report any errors on the issues tab on this Github repo.
+
+# Geolocation FLags:
+
+1. Go to https://ipstack.com/ and get an API key for free.
+
+2. Enable LocationFlags in the config.yml and also input your token there.
